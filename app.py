@@ -1,9 +1,9 @@
 import streamlit as st
 
-st.title("はじめての公開Webアプリ")
+st.title("公開Webアプリ")
 
 # 画面に入力欄を作る
-name = st.text_input("あなたの名前を入力してください")
+name = st.text_input("名前を入力してください")
 
 # ボタンが押されたときの処理
 if st.button("あいさつする"):
